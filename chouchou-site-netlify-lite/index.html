@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>丑丑大人在线营业</title>
+    <meta name="description" content="8岁但仍坚持一线管理人类的银渐层领导，丑丑大人的专属互动站。">
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="page-magic" aria-hidden="true">
+      <span class="magic-deco deco-moon">☾</span>
+      <span class="magic-deco deco-sun">✺</span>
+      <span class="magic-deco deco-star deco-star-a">✦</span>
+      <span class="magic-deco deco-star deco-star-b">✧</span>
+      <span class="magic-deco deco-feather">羽</span>
+      <span class="magic-deco deco-feather deco-feather-b">羽</span>
+      <span class="magic-card card-a"></span>
+      <span class="magic-card card-b"></span>
+      <span class="magic-card card-c"></span>
+      <span class="magic-card card-d"></span>
+    </div>
+    <div class="summon" id="summon">
+      <div class="summon__sky"></div>
+      <div class="summon__stage">
+        <div class="magic-orbit" aria-hidden="true">
+          <span style="--i:0">PAW</span>
+          <span style="--i:1">MOON</span>
+          <span style="--i:2">CRAB</span>
+          <span style="--i:3">BEEF</span>
+          <span style="--i:4">STAR</span>
+          <span style="--i:5">SHRIMP</span>
+          <span style="--i:6">CHOUCHOU</span>
+          <span style="--i:7">ONLINE</span>
+        </div>
+        <div class="summon__beam"></div>
+        <img class="summon__cat summon__cat--photo" src="./assets/photos/chouchou-magic-manager-blue-v2.jpg" alt="丑丑大人的蓝金魔法管理者主视觉">
+      </div>
+      <div class="summon__copy">
+          <p>CHOUCHOU MAGIC ACCESS</p>
+        <h1><span>丑丑大人</span><span>在线营业</span></h1>
+        <div class="summon__status" id="summonStatus">正在检测供奉：罐罐 / 螃蟹 / 牛肉 / 虾</div>
+        <button class="primary-action" id="enterBtn" type="button">申请觐见</button>
+      </div>
+    </div>
+
+    <main class="app-shell" id="app">
+      <section class="hero" aria-labelledby="siteTitle">
+        <div class="hero__media">
+          <div class="sigil" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="role-stage role-stage--photo">
+            <img src="./assets/photos/chouchou-magic-manager-blue-v2.jpg" alt="丑丑大人的蓝金魔法管理者主视觉">
+            <div class="stage-badge"><span>8岁猫领导</span><strong>一线管理中</strong></div>
+          </div>
+        </div>
+        <div class="hero__content">
+          <p class="eyebrow">8岁 · 银渐层 · 家宅管理层</p>
+          <h1 id="siteTitle"><span>丑丑大人</span><span>在线营业</span></h1>
+          <p class="hero__lead"><span>圆脸绿眼，银白厚毛；高冷审批，偶尔贴贴。</span><span>人类，请排队。</span></p>
+          <div class="visitor-pass" id="visitorPass">
+            <span>今日访客身份</span>
+            <strong id="visitorRole">生成中</strong>
+            <em id="visitorPermit">等待丑丑审批</em>
+          </div>
+          <div class="offering-strip" aria-label="供奉清单">
+            <span>供奉清单</span>
+            <button class="offering-chip" data-offering="can" type="button"><span>🥫</span><b>罐罐</b></button>
+            <button class="offering-chip" data-offering="crab" type="button"><span>🦀</span><b>螃蟹</b></button>
+            <button class="offering-chip" data-offering="beef" type="button"><span>🥩</span><b>牛肉</b></button>
+            <button class="offering-chip" data-offering="shrimp" type="button"><span>🦐</span><b>虾</b></button>
+          </div>
+          <div class="hero__actions" aria-label="和丑丑互动">
+            <button class="command" data-action="feed" type="button">
+              <span class="command__icon">食</span>
+              <span>开罐供奉</span>
+            </button>
+            <button class="command" data-action="pet" type="button">
+              <span class="command__icon">摸</span>
+              <span>申请摸头</span>
+            </button>
+            <button class="command" data-action="summon" type="button">
+              <span class="command__icon">召</span>
+              <span>召唤丑丑</span>
+            </button>
+            <button class="command" data-action="fortune" type="button">
+              <span class="command__icon">签</span>
+              <span>今日猫签</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard" aria-label="丑丑互动面板">
+        <div class="reaction-panel" id="reactionPanel">
+          <div>
+            <p class="panel-label">当前反馈</p>
+            <h2 id="reactionTitle">领导正在观察你</h2>
+          </div>
+          <p id="reactionText">请保持礼貌，缓慢靠近，并准备好罐罐、螃蟹、牛肉或虾。</p>
+          <img id="reactionImage" src="./assets/photos/chouchou-close-face.jpg" alt="丑丑近距离看镜头">
+        </div>
+
+        <div class="profile">
+          <p class="panel-label">角色档案</p>
+          <h2>丑丑大人</h2>
+          <dl>
+            <div>
+              <dt>职位</dt>
+              <dd>一线人类管理领导</dd>
+            </div>
+            <div>
+              <dt>体型</dt>
+              <dd>圆润银白，重心稳定，适合坐镇</dd>
+            </div>
+            <div>
+              <dt>眼神</dt>
+              <dd>大而亮，常用于审查供奉质量</dd>
+            </div>
+            <div>
+              <dt>偏好</dt>
+              <dd>罐罐、螃蟹、牛肉、虾，以及被尊重</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="traits" aria-labelledby="traitsTitle">
+        <div class="section-head">
+          <p class="eyebrow">PERSONALITY MATRIX</p>
+          <h2 id="traitsTitle">领导气质提取</h2>
+        </div>
+        <div class="trait-grid">
+          <article>
+            <span>01</span>
+            <h3>高冷审批</h3>
+            <p>不是不理你，是正在评估你今天是否具备觐见资格。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>窝里横</h3>
+            <p>沙发、猫窝、纸箱和地板，都属于丑丑实际管辖范围。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>傲娇暖心</h3>
+            <p>嘴上保持领导威严，身体偶尔自动靠近人类取暖。</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>供奉精准</h3>
+            <p>罐罐是基础礼仪，螃蟹、牛肉、虾是高级权限。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="realm" aria-labelledby="realmTitle">
+        <div class="section-head">
+          <p class="eyebrow">CHOUCHOU REALM</p>
+          <h2 id="realmTitle">领地巡逻记录</h2>
+        </div>
+        <div class="realm-grid">
+          <figure>
+            <img src="./assets/photos/chouchou-fluffy-den.jpg" alt="丑丑在毛绒猫窝里">
+            <figcaption>毛绒寝宫：批准短暂停留。</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/photos/chouchou-cardboard-base.jpg" alt="丑丑在猫形纸箱洞里">
+            <figcaption>纸箱基地：战略观察点。</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/photos/chouchou-patrol-back.jpg" alt="丑丑背对镜头巡视家中">
+            <figcaption>日常巡逻：保持领地秩序。</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/photos/chouchou-green-wrap.jpg" alt="丑丑裹在绿色袋子里">
+            <figcaption>临时制服：非常规但有效。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="memories" aria-labelledby="memoryTitle">
+        <div class="section-head">
+          <p class="eyebrow">EVIDENCE ROOM</p>
+          <h2 id="memoryTitle">名场面回放</h2>
+        </div>
+        <div class="video-grid">
+          <video controls preload="metadata" src="./assets/videos/4b8ce109abb5db62d8d74515dc756bb3.mp4"></video>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" aria-live="polite"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>

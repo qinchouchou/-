@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" role="img" aria-labelledby="title desc">
+  <title id="title">丑丑大人 2D 角色形象</title>
+  <desc id="desc">银渐层猫咪，圆脸绿眼睛，戴着蓝色变装头巾，尾巴上扬。</desc>
+  <defs>
+    <linearGradient id="fur" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset=".48" stop-color="#d9e1e7"/>
+      <stop offset="1" stop-color="#aebbc5"/>
+    </linearGradient>
+    <linearGradient id="furDark" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d3dde5"/>
+      <stop offset="1" stop-color="#8796a3"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="0" x2="1">
+      <stop offset="0" stop-color="#8fe4ee"/>
+      <stop offset="1" stop-color="#61bdd4"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#29384a" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <ellipse cx="322" cy="654" rx="178" ry="28" fill="#c7a04f" opacity=".22"/>
+  <path d="M431 422c62-18 98-67 90-128-6-45-39-74-68-64-31 11-29 49-15 75 10 18 7 39-19 51" fill="none" stroke="url(#furDark)" stroke-width="46" stroke-linecap="round"/>
+  <path d="M229 395h188c54 38 82 92 76 158-7 75-64 111-170 111-108 0-171-38-176-113-4-64 25-118 82-156Z" fill="url(#fur)" filter="url(#shadow)"/>
+  <path d="M226 408c37 39 154 42 194 0 12 44 8 87-8 124-16 37-46 55-89 55-44 0-75-18-91-55-17-38-19-80-6-124Z" fill="#f7fafc" opacity=".78"/>
+  <path d="M211 176c-52 30-86 83-86 143 0 109 88 183 197 183 111 0 199-74 199-183 0-61-35-115-89-145-55-31-162-30-221 2Z" fill="url(#fur)" filter="url(#shadow)"/>
+  <path d="M178 195 117 96c-9-14 3-31 19-26l112 38Z" fill="url(#hood)"/>
+  <path d="M461 194 525 95c9-14-3-31-20-26l-115 39Z" fill="url(#hood)"/>
+  <path d="M188 160c66-57 201-58 267 0l-23 65c-52-30-166-30-219 0Z" fill="url(#hood)"/>
+  <path d="M175 191c17-16 39-28 64-36M465 191c-18-16-41-28-66-36" fill="none" stroke="#4aa9bf" stroke-width="9" stroke-linecap="round"/>
+  <path d="M204 282c23-18 55-19 82-5M361 277c28-14 60-12 82 7" fill="none" stroke="#7b8a96" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="254" cy="328" rx="35" ry="41" fill="#b5db9d"/>
+  <ellipse cx="389" cy="328" rx="35" ry="41" fill="#b5db9d"/>
+  <ellipse cx="254" cy="329" rx="13" ry="25" fill="#182431"/>
+  <ellipse cx="389" cy="329" rx="13" ry="25" fill="#182431"/>
+  <circle cx="242" cy="312" r="7" fill="#fff"/>
+  <circle cx="377" cy="312" r="7" fill="#fff"/>
+  <path d="M321 360c-11 0-22 6-27 16 10 10 44 10 54 0-5-10-16-16-27-16Z" fill="#6c7480"/>
+  <path d="M320 380c-3 19-17 28-38 27M322 380c3 19 18 28 39 27" fill="none" stroke="#6c7480" stroke-width="7" stroke-linecap="round"/>
+  <path d="M164 354c-36-10-69-10-103-1M169 381c-38 2-70 10-101 25M478 354c36-10 69-10 103-1M472 381c38 2 70 10 101 25" fill="none" stroke="#8796a3" stroke-width="7" stroke-linecap="round"/>
+  <path d="M240 523c-44 22-70 64-69 115M404 523c44 22 70 64 69 115" fill="none" stroke="#c4cdd4" stroke-width="36" stroke-linecap="round"/>
+  <path d="M286 610h73" stroke="#9caab4" stroke-width="13" stroke-linecap="round"/>
+  <path d="M210 470c61 35 163 34 224 0" fill="none" stroke="#d95d83" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="429" cy="466" r="19" fill="#f5c85f"/>
+</svg>
